@@ -3,5 +3,8 @@
   "item.dnaiolltutorialmod.raw_adamantium": "Raw Adamantium",
 
   "block.dnaiolltutorialmod.adamantium_block": "Block of Adamantium",
-  "block.dnaiolltutorialmod.adamantium_ore": "Adamantium Ore"
+  "block.dnaiolltutorialmod.adamantium_ore": "Adamantium Ore",
+
+  "creativetab.dnaiolltutorialmod.adamantium_items": "Adamantium Items",
+  "creativetab.dnaiolltutorialmod.adamantium_blocks": "Adamantium Blocks"
 }
