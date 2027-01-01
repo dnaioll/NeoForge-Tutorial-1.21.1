@@ -34,6 +34,7 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModBlocks.ADAMANTIUM_BLOCK);
                         output.accept(ModBlocks.ADAMANTIUM_ORE);
+                        output.accept(ModBlocks.DEEPSLATE_ADAMANTIUM_ORE);
                     }).build());
 
     public static void register(IEventBus eventBus) {

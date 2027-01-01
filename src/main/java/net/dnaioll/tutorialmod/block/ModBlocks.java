@@ -22,7 +22,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> ADAMANTIUM_BLOCK = registerBlock("adamantium_block",
             () -> new Block(BlockBehaviour.Properties.of()
-                    .strength(4f)
+                    .strength(5f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.NETHERITE_BLOCK)));
 
@@ -32,6 +32,13 @@ public class ModBlocks {
                     .strength(3f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)));
+
+    public static final DeferredBlock<Block> DEEPSLATE_ADAMANTIUM_ORE = registerBlock("deepslate_adamantium_ore",
+            () -> new DropExperienceBlock(UniformInt.of(4, 8),
+                    BlockBehaviour.Properties.of()
+                            .strength(4f)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.DEEPSLATE)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
