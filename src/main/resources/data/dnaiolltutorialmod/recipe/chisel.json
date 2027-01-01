@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "dnaiolltutorialmod:adamantium"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "A ",
+    " S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dnaiolltutorialmod:chisel"
+  }
+}

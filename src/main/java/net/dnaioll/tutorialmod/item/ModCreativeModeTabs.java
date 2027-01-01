@@ -24,6 +24,9 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.ADAMANTIUM);
                         output.accept(ModItems.RAW_ADAMANTIUM);
+
+                        output.accept(ModItems.CHISEL);
+                        output.accept(ModItems.FLUTE);
                     }).build());
 
     public static final Supplier<CreativeModeTab> ADAMANTIUM_BLOCK_TAB = CREATIVE_MODE_TAB.register("adamantium_blocks_tab",
